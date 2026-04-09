@@ -1,5 +1,5 @@
 const CLIENT_ID = 'ead045ff3e424946b8355b841fbf4881';
-const REDIRECT_URI = window.location.origin + '/redirect.html';
+const REDIRECT_URI = https://kidsoz.github.io/spotify-quiz/redirect.html + '/redirect.html';
 const SCOPES = 'playlist-read-private playlist-read-collaborative';
 
 const loginBtn=document.getElementById('loginBtn');
